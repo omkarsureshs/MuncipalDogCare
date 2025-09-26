@@ -19,7 +19,6 @@ import AnalyticsScreen from './src/screens/AnalyticsScreen';
 import SystemUsersScreen from './src/screens/SystemUsersScreen';
 import ReportsScreen from './src/screens/ReportsScreen';
 
-
 const Stack = createStackNavigator();
 
 export default function App() {
@@ -53,7 +52,6 @@ export default function App() {
 <Stack.Screen 
           name="Register" 
           component={RegisterScreen} 
-
         />  
         <Stack.Screen 
           name="AdminDashboard" 
@@ -71,7 +69,6 @@ export default function App() {
       component={ReportsScreen} 
        options={{ headerShown: false }} 
       />
-
       </Stack.Navigator>
     </NavigationContainer>
   );
